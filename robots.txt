@@ -23,4 +23,5 @@ Allow: /
 User-agent: Yeti
 Allow: /
 
+Sitemap: https://dmstjd82-dev.github.io/sitemap.xml
 Sitemap: https://dmstjd82-dev.github.io/estethia-cheomdan/sitemap.xml
